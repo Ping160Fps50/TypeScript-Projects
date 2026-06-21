@@ -1,1 +1,1 @@
-typescript practicing!
+typescript practicing
